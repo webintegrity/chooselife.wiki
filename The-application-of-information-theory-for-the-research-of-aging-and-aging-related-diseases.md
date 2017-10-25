@@ -80,7 +80,7 @@ NSE  normalized Shannon entropy
 
 PBMC  peripheral blood mononuclear cells  
 
-SampEnsample entropy  
+SampEn sample entropy  
 
 
 Keywords  

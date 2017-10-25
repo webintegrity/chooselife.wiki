@@ -26,5 +26,6 @@ If we are really lucky (I wonder if we will be at this stage), we can have data 
 About the benefits of ML over statistics. I must say I am not an expert in ML. We did our work, in cooperation with mathematicians and programmers (who perhaps may be also involved at a later stage, when there is some “horizon” seen to this project) – using information-theoretical analysis, with such measures as entropy and mutual information, which is a kind of pattern recognition that is generally implied in ML. From that perspective, it seems to me that the main advantage is indeed the use of pattern recognition, allowing predictions for concrete new cases, unlike usual statistics that is mainly descriptive, and seldom does the leap from correlations to predictions. There are particular advantages to information-theoretical pattern recognition that I am more aware of. You may be aware of other advantages of other types of pattern recognition / ML.
  
 ##summary article
+
  on the uses of information-theoretical analysis for aging research (free to download until November 3).
 https://authors.elsevier.com/a/1VjWG14SFllrdt

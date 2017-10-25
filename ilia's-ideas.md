@@ -1,8 +1,8 @@
 Welcome to the chooselife wiki!
 :
-I believe the main purpose of such a project could be to evaluate risk factors for old-age multimorbidity, and the effectiveness of interventions (therapeutic or behavioral) in reducing the risk factors and diminishing old-age multimorbidity.
+## main purpose of such a project could be to evaluate risk factors for old-age multimorbidity, and the effectiveness of interventions (therapeutic or behavioral) in reducing the risk factors and diminishing old-age multimorbidity.
  
-##types of data:  
+## types of data:  
 
 ###1)      Diagnoses of diseases – to establish a multimorbidity measure (index).  
 
